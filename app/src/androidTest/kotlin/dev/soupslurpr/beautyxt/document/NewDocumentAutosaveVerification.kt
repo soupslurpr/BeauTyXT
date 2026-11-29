@@ -19,7 +19,8 @@ import dev.soupslurpr.beautyxt.ui.autosave.NewDocumentFolderClient
 import java.io.File
 import kotlinx.coroutines.runBlocking
 
-private const val INTERVIEW_NOTES_TOKEN = "Interview notes: BeauTyXT autosave verification token"
+// End with punctuation so IME word composition at the caret does not defer autosave on physical devices.
+private const val INTERVIEW_NOTES_TOKEN = "Interview notes: BeauTyXT autosave verification token."
 
 /** Verifies real SAF tree grants, lazy verified autosave, provider rejections, and zero-leak audits. */
 internal fun Instrumentation.verifyNewDocumentAutosave() {

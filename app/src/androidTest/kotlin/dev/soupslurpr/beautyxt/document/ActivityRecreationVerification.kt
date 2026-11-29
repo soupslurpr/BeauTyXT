@@ -375,7 +375,12 @@ internal fun Instrumentation.verifyComposingHistoryInteractions() {
         waitForEditorText(TEST_HISTORY_WORD)
         waitForImeVisibility(activity, visible = true)
 
-        editThroughInputConnection(activity) { connection -> connection.commitText(" ", 1) }
+        // An installed IME can asynchronously resume composition on the restored word at the caret;
+        // finish any IME-resumed span before sending raw InputConnection edits that expect append.
+        editThroughInputConnection(activity) { connection ->
+            connection.finishComposingText()
+            connection.commitText(" ", 1)
+        }
         waitForEditorText("$TEST_HISTORY_WORD ")
         requireActionableContentDescription("Undo").performRequiredClick()
         waitForEditorText(TEST_HISTORY_WORD)
@@ -393,6 +398,7 @@ internal fun Instrumentation.verifyComposingHistoryInteractions() {
         editThroughInputConnection(activity) { connection ->
             branchConnection = connection
             traceComposingHistoryInput("before branch", connection)
+            connection.finishComposingText()
             connection.setComposingText(" branch", 1).also { accepted ->
                 Log.i("BeauTyXTInputVerification", "setComposingText branch accepted=$accepted")
                 traceComposingHistoryInput("after branch command", connection)
