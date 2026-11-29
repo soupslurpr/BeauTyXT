@@ -9,7 +9,7 @@ repository.workspace = true
 rust-version.workspace = true
 
 [dependencies]
-sha2 = { version = "0.11.0", default-features = false }
+sha2 = { version = "0.11.2", default-features = false }
 
 [lints]
 workspace = true

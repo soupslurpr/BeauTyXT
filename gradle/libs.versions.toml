@@ -1,6 +1,6 @@
 [versions]
 activityCompose = "1.13.0"
-androidGradlePlugin = "9.5.2"
+androidGradlePlugin = "9.5.3"
 cameraX = "1.7.0"
 composeBom = "2026.11.01"
 coreKtx = "1.19.1"

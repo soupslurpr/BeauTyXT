@@ -35,7 +35,7 @@ class ThirdPartyNoticesTest {
             "androidx.camera:camera-core:1.7.0",
             "org.jetbrains.kotlin:kotlin-stdlib:2.4.21",
             "pulldown-cmark 0.13.6",
-            "qrcode 0.14.1",
+            "qrcode 0.15.0",
             "quircs 0.10.3",
             "rxing 0.9.4",
             "2010-2012 Daniel Beer",

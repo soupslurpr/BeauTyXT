@@ -16,7 +16,7 @@ crate-type = ["cdylib"]
 beautyxt-export-core = { path = "../export-core" }
 beautyxt-source-save-core = { path = "../source-save-core" }
 libc = "0.2.191"
-sha2 = { version = "0.11.1", default-features = false }
+sha2 = { version = "0.11.2", default-features = false }
 
 [target.'cfg(target_os = "android")'.dependencies]
 beautyxt-native-service = { path = "../native-service" }
