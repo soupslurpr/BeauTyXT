@@ -76,7 +76,7 @@ The diagram stack uses `usvg` 0.50.0, HarfRust/Fontations, and Skrifa (0.49.0,
 shared with `usvg`), eliminating the standalone `ttf-parser` crate from
 `Cargo.lock` (`fontdb` 0.24.0 retains its minimal inlined `ttf-parser` 0.25.1
 subset for font `name` and partial `OS/2` table metadata). Math and printing use
-Skrifa 0.50.0. Merman 0.11.0 enables only the five admitted diagram families and
+Skrifa 0.50.0. Merman 0.11.0 enables only the 12 admitted diagram families and
 fixes the earlier sequence-parser empty-comment stall while BeauTyXT retains its
 isolated watchdog and regression coverage (see the
 [native illustration reference](native-illustrations.md#parser-containment-regression)).

@@ -464,7 +464,7 @@ android {
         applicationId = "dev.soupslurpr.beautyxt"
         minSdk = 37
         targetSdk = 37
-        versionCode = 85
+        versionCode = 86
         versionName = versionCode.toString()
         testInstrumentationRunner =
             "dev.soupslurpr.beautyxt.document.DocumentBridgeInstrumentation"
